@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Служебная записка: Операция «Гравитационный поводок» — База «Титан-Орб»</title>
+  <style>
+    :root {
+      --bg-color: #090b0f;
+      --surface-color: #10141d;
+      --panel-bg: #151b26;
+      --text-main: #d8dee9;
+      --text-muted: #7f899d;
+      --accent-blue: #4fc3f7;
+      --accent-amber: #ffb74d;
+      --accent-red: #ef5350;
+      --accent-green: #81c784;
+      --border-color: #21293a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      font-size: 16.5px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 780px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 2.5rem 3rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-amber), var(--accent-blue));
+    }
+
+    .classification-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.76rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .stamp {
+      color: var(--accent-red);
+      border: 1px solid rgba(239, 83, 80, 0.5);
+      background-color: rgba(239, 83, 80, 0.08);
+      padding: 0.25rem 0.65rem;
+      border-radius: 3px;
+      font-weight: 700;
+    }
+
+    .doc-id {
+      color: var(--text-muted);
+    }
+
+    header h1 {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.25rem;
+      text-transform: uppercase;
+    }
+
+    .memo-grid {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 0.55rem 1rem;
+      background-color: var(--panel-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 1.15rem 1.35rem;
+      margin-bottom: 2rem;
+      font-size: 0.92rem;
+    }
+
+    .memo-label {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+
+    .memo-value {
+      color: #eceff4;
+      font-weight: 500;
+    }
+
+    .memo-value.urgent {
+      color: var(--accent-amber);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-weight: 700;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-blue);
+      margin-bottom: 0.9rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    ul, ol {
+      margin: 0.75rem 0 1.25rem 1.4rem;
+    }
+
+    li {
+      margin-bottom: 0.55rem;
+    }
+
+    li strong {
+      color: #ffffff;
+    }
+
+    .formula-box {
+      margin: 1.25rem 0;
+      padding: 1rem 1.35rem;
+      background-color: #0b0e14;
+      border-left: 3px solid var(--accent-blue);
+      border-radius: 0 6px 6px 0;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.95rem;
+      color: var(--accent-blue);
+    }
+
+    .formula-box .sub {
+      display: block;
+      margin-top: 0.4rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .total-badge {
+      display: inline-block;
+      margin-top: 0.4rem;
+      padding: 0.45rem 0.9rem;
+      background-color: rgba(129, 199, 132, 0.1);
+      border: 1px solid rgba(129, 199, 132, 0.4);
+      border-radius: 4px;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.9rem;
+      color: var(--accent-green);
+      font-weight: 600;
+    }
+
+    .directive-box {
+      margin-top: 1.5rem;
+      padding: 1.15rem 1.35rem;
+      background-color: rgba(255, 183, 77, 0.06);
+      border: 1px solid rgba(255, 183, 77, 0.35);
+      border-radius: 6px;
+    }
+
+    .directive-box h3 {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-amber);
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      margin-top: 2.25rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .memo-grid {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+      }
+
+      .memo-label {
+        margin-top: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="classification-bar">
+      <span class="stamp">Совершенно секретно // Контур «Ксено»</span>
+      <span class="doc-id">АРХИВ: TO-SAT-01/44 &middot; КАНАЛ: ОПТИКА-УЗКИЙ</span>
+    </div>
+
+    <header>
+      <h1>Служебная записка: Операция «Гравитационный поводок»</h1>
+    </header>
+
+    <div class="memo-grid">
+      <div class="memo-label">Кому:</div>
+      <div class="memo-value">Оперативному штабу сектора Сатурна; копия &mdash; выносной пост &laquo;Депо-4&raquo; (Громову&nbsp;И.&nbsp;В.)</div>
+
+      <div class="memo-label">От:</div>
+      <div class="memo-value">Технический отдел базы &laquo;Титан-Орб&raquo; (Группа орбитальной механики и ксенометрологии)</div>
+
+      <div class="memo-label">Тема:</div>
+      <div class="memo-value">Бесконтактный подъём орбиты Объекта-01 (&laquo;Пластина Жюлиа&raquo;)</div>
+
+      <div class="memo-label">Критическое окно:</div>
+      <div class="memo-value urgent">54 суток до входа в плотные шлейфы кольца A</div>
+    </div>
+
+    <section>
+      <h2>1. Почему отвергнуты электромагнитные и оптические методы</h2>
+      <p>Первичные предложения задействовать индукционный буксир (на вихревых токах Фуко) или световое давление орбитального лазера <strong>отклонены</strong>.</p>
+      <ul>
+        <li>Пластина выполнена из ферромагнитного железо-никелевого сплава (90/8), а её рабочая грань представляет собой четырёхмерную фазовую голограмму с шагом на уровне кристаллической решётки (<strong>~0,25&nbsp;нм</strong>).</li>
+        <li>Любые вихревые токи или поглощение лазерного излучения вызовут градиент нагрева. Даже локальный перепад в <strong>0,5&nbsp;К</strong> деформирует трёхметровый металлический лист на сотни нанометров и необратимо &laquo;размоет&raquo; фазовый фронт при считывании.</li>
+        <li>Единственное взаимодействие во Вселенной, которое действует на каждый атом пластины строго одинаково, не вызывает внутренних напряжений, не греет металл и не требует физического контакта &mdash; <strong>гравитация</strong>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Инженерное решение: сборный гравитационный тягач</h2>
+      <p>Чтобы не тащить артефакт в гравитационный колодец Титана (что потребовало бы &Delta;v &gt; 5&nbsp;км/с), мы не буксируем объект к базе &mdash; <strong>мы лишь слегка приподнимаем его перицентр на 150&nbsp;км</strong>, чтобы вывести пластину из разреженного газо-пылевого гало кольца&nbsp;A на устойчивую круговую орбиту.</p>
+      <p><strong>Требуемый суммарный импульс:</strong> &Delta;v = 4,5&nbsp;м/с.</p>
+      <p><strong>Сбор массы (&laquo;Гравитационный кулак&raquo;):</strong> в течение 36 часов в точку рандеву стягиваются все тяжёлые суда и балластные грузы сектора Сатурна:</p>
+      <ol>
+        <li>Четыре рудовозные баржи с водяным и силикатным балластом с орбиты Энцелада (4 &times; 8&nbsp;500&nbsp;т = <strong>34&nbsp;000&nbsp;т</strong>);</li>
+        <li>Два межорбитальных атомных буксира базы &laquo;Титан-Орб&raquo; (2 &times; 3&nbsp;200&nbsp;т = <strong>6&nbsp;400&nbsp;т</strong>);</li>
+        <li>Секция свинцово-полиэтиленовой радиационной защиты с докового терминала (<strong>2&nbsp;600&nbsp;т</strong>).</li>
+      </ol>
+      <div class="total-badge">Итоговая гравитирующая масса кластера: M = 43 000 тонн</div>
+    </section>
+
+    <section>
+      <h2>3. Кинематика и геометрия удержания</h2>
+      <ol>
+        <li><strong>Построение:</strong> баржи и буксиры стыкуются в плотный компактный кластер радиусом 14&nbsp;м и зависают в <strong>35&nbsp;метрах</strong> строго впереди пластины по вектору её орбитальной скорости (со стороны зеркальной грани).</li>
+        <li><strong>Тяга и защита от выхлопа:</strong> чтобы кластер не упал на пластину под действием взаимного притяжения, ионные двигатели внешних буксиров работают непрерывно с микротягой <strong>95&nbsp;мН</strong>, но их сопла разведены в стороны под углом <strong>55&deg;</strong> от оси на пластину &mdash; ни один ион реактивной струи не попадает на поверхность артефакта.</li>
+        <li><strong>Расчётный темп набора скорости:</strong></li>
+      </ol>
+
+      <div class="formula-box">
+        a = G &middot; M / r&sup2; = (6,674 &times; 10&sup1;&sup1; &middot; 4,3 &times; 10&sup7;) / 35&sup2; = 2,34 &times; 10&sup6; м/с&sup2;
+ <div class="formula-box">
+        a = G &middot; M / r&sup2; = (6,674 &times; 10<sup>&minus;11</sup> &middot; 4,3 &times; 10<sup>7</sup>) / 35&sup2; = 2,34 &times; 10<sup>&minus;6</sup>&nbsp;м/с&sup2;
+        <span class="sub">За 22 суток непрерывного висения пластина без единого прикосновения наберёт &Delta;v = 4,45&nbsp;м/с. Перицентр поднимется на 148&nbsp;км &mdash; выше границы пылевого трения кольца&nbsp;A.</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Дальнейший регламент</h2>
+      <p>На <strong>23-и сутки</strong> гравитационный кластер плавно отводится на 500&nbsp;м в сторону. На освободившееся место выходит беспилотный оптический сканер с перестраиваемыми лазерами нулевой мощности для послойного снятия четырёхмерной голограммы на месте.</p>
+
+      <div class="directive-box">
+        <h3>Директива посту &laquo;Депо-4&raquo; (Громову&nbsp;И.&nbsp;В.)</h3>
+        <p>Удерживать дистанцию не ближе <strong>150&nbsp;м</strong>, исключить работу маневровых двигателей в створе пластины. Обеспечить узкий оптический маяк наведения для головного буксира первой рудовозной баржи (расчётное время подхода &mdash; через 14&nbsp;часов).</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>ПЕРЕДАЧА: ЛАЗЕРНЫЙ РЕТРАНСЛЯТОР ТИТАН &rarr; ТЕФИЯ</span>
+      <span>КОНТРОЛЬНАЯ СУММА: OK</span>
+    </footer>
+  </main>
+</body>
+</html>
