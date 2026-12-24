@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Три минуты до закрытия — Архив цикла</title>
+  <style>
+    :root {
+      --bg-color: #090b0f;
+      --surface-color: #10141d;
+      --card-bg: #151b26;
+      --text-main: #d8dee9;
+      --text-muted: #7f899d;
+      --accent-blue: #4fc3f7;
+      --accent-amber: #ffb74d;
+      --accent-green: #81c784;
+      --border-color: #21293a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+      padding: 2.5rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 780px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.25rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-blue), var(--accent-amber), var(--accent-green));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.75rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .series-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-blue);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 0.85rem;
+    }
+
+    .synopsis {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      max-width: 640px;
+    }
+
+    .toc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .toc-card {
+      display: block;
+      text-decoration: none;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1.35rem 1.5rem;
+      transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .toc-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-blue);
+      background-color: #19202e;
+    }
+
+    .toc-card.doc-card {
+      border-left: 3px solid var(--accent-amber);
+    }
+
+    .toc-card.doc-card:hover {
+      border-color: var(--accent-amber);
+    }
+
+    .toc-card.final-card {
+      border-left: 3px solid var(--accent-green);
+    }
+
+    .toc-card.final-card:hover {
+      border-color: var(--accent-green);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .card-badge {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.76rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-blue);
+      font-weight: 600;
+    }
+
+    .doc-card .card-badge {
+      color: var(--accent-amber);
+    }
+
+    .final-card .card-badge {
+      color: var(--accent-green);
+    }
+
+    .card-meta {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 0.4rem;
+    }
+
+    .card-desc {
+      font-size: 0.92rem;
+      color: var(--text-main);
+      opacity: 0.88;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px dashed var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.35rem;
+      }
+
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="series-tag">Научно-фантастический цикл // Сектор Сатурна</span>
+      <h1>Три минуты до закрытия</h1>
+      <p class="synopsis">Полная хроника первого контакта у внешнего края кольца&nbsp;A: от нейтринной вспышки сквозь толщу газового гиганта до бесконтактного спасения атомарной голограммы и расшифровки межзвёздной карты.</p>
+    </header>
+
+    <nav class="toc-list" aria-label="Оглавление цикла">
+      <a href="scene-1.html" class="toc-card">
+        <div class="card-top">
+          <span class="card-badge">Сцена I &middot; Выносной пост &laquo;Депо-4&raquo;</span>
+          <span class="card-meta">Орбита Тефии &middot; Т&minus;08:00</span>
+        </div>
+        <div class="card-title">Три минуты до закрытия</div>
+        <p class="card-desc">Нейтринный прожектор сквозь Сатурн, восемь часов баллистического ожидания, лазерная связь с Титаном и выход десантного катера из тающей этановой пробки.</p>
+      </a>
+
+      <a href="scene-2.html" class="toc-card">
+        <div class="card-top">
+          <span class="card-badge">Сцена II &middot; Внешний край кольца A</span>
+          <span class="card-meta">Дистанция 100 км &middot; Период 4,2 с</span>
+        </div>
+        <div class="card-title">В плоскости колец</div>
+        <p class="card-desc">Сорок минут орбитального сближения, трёхметровая пластина в форме множества Жюлиа, калибровочная сетка комплексной плоскости и запрет на захват.</p>
+      </a>
+
+      <a href="scene-3.html" class="toc-card">
+        <div class="card-top">
+          <span class="card-badge">Сцена III &middot; Исследование</span>
+          <span class="card-meta">Окно орбиты: ~60 сут</span>
+        </div>
+        <div class="card-title">Железо и свет</div>
+        <p class="card-desc">Банальный метеоритный сплав, узор глубиной до кристаллической решётки, догадка о четырёхмерной голограмме и два месяца до падения в атмосферу Сатурна.</p>
+      </a>
+
+      <a href="memo-gravity-tug.html" class="toc-card doc-card">
+        <div class="card-top">
+          <span class="card-badge">Приложение &middot; Архив «Титан-Орб»</span>
+          <span class="card-meta">TO-SAT-01/44 &middot; Сов. секретно</span>
+        </div>
+        <div class="card-title">Служебная записка: Операция «Гравитационный поводок»</div>
+        <p class="card-desc">Инженерный расчёт бесконтактного подъёма перицентра на 148&nbsp;км с помощью сборного гравитационного кластера массой 43&nbsp;000 тонн без единого джоуля нагрева.</p>
+      </a>
+
+      <a href="scene-4.html" class="toc-card final-card">
+        <div class="card-top">
+          <span class="card-badge">Сцена IV &middot; Финал цикла</span>
+          <span class="card-meta">Масса 43 000 т &middot; Резонанс 137 нм</span>
+        </div>
+        <div class="card-title">Нить тяжести</div>
+        <p class="card-desc">Двадцать три дня висения каравана барж над тонкой плитой, вспышка фазовой голограммы на 137&nbsp;нанометрах и звёздное расписание вместо письма.</p>
+      </a>
+    </nav>
+
+    <footer>
+      <span>КОНТУР: САТУРН &mdash; ТЕФИЯ &mdash; КОЛЬЦО A</span>
+      <span>АРХИВ: index.html + 5 ДОКУМЕНТОВ</span>
+    </footer>
+  </main>
+</body>
+</html>
+
