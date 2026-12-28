@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Циклер Земля — Венера — Сцена II</title>
+  <style>
+    :root {
+      --bg-color: #12100f;
+      --surface-color: #1b1816;
+      --text-main: #ebe4dc;
+      --text-muted: #9e9389;
+      --accent-amber: #e09f5a;
+      --accent-coffee: #b87b4b;
+      --border-color: #2e2925;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-coffee), var(--accent-amber));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f7f2ec;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    article p {
+      margin-bottom: 1.25rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    article p.dialogue {
+      padding-left: 1rem;
+      border-left: 2px solid var(--accent-coffee);
+      color: #f7f2ec;
+    }
+
+    .nav-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-amber);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Паром «Геспер-4» &middot; Сцена II</span>
+      <h1>Капсула над оранжереей</h1>
+      <div class="meta-bar">
+        <span>Дистанция от Земли: 1,4 млн км</span>
+        <span>Задержка сигнала: 9,3 сек</span>
+      </div>
+    </header>
+
+    <article>
+      <p class="dialogue">&mdash; Ну, иди устраивайся, &mdash; кивнула Ирина, когда Лев допил кофе. &mdash; Эта кружка теперь твоя, с синей риской. Воды-то вокруг океан, в радиационной рубашке корпуса, но лишней на мытьё посуды у нас нет &mdash; грязь через фильтры перерабатывать дорого, так что каждый сам свой металл протирает и в свой пенал прячет. Жилой отсек за технической переборкой налево, вторая капсула над гидропоникой &mdash; там даже смотровое окно в полу есть, если коврик откинуть.</p>
+
+      <p>Лев подхватил баулы, зажал термокружку под мышкой и прошёл из кают-компании в узкий технический коридор, зажатый серебристыми трубами регенерации. Личные каюты на &laquo;Геспере&raquo; не строили как гостиничные номера &mdash; просто рассовали четыре звукоизолированные спальные капсулы в нишах технического отсека прямо над проходом оранжереи, чтобы не тратить драгоценный объём жилой линзы.</p>
+
+      <p>Его капсула оказалась тесной, но уютной, как купе старого ночного поезда: узкая койка с широкими ремнями для фиксации во сне, откидной столик, полка с магнитными зажимами и толстое поликарбонатное окно в полу у самой койки. Снизу, словно с потолка, в резкой, довольно неприятной красно-фиолетовой фитоподсветке виднелись стеллажи с кресс-салатом, пряными травами и капельными трубками в герметичном отсеке гидропоники, где для растений держали повышенный уровень углекислого газа. Кто-то из прежних вахтенных бросил прямо поверх стекла полупрозрачный жёлтый силиконовый коврик &mdash; он работал как светофильтр, гасил кислотную фиолетовость и превращал её в тёплое, медово-янтарное свечение под ногами.</p>
+
+      <p>Лев расстегнул первый, малый баул и разложил по нишам скудный личный скарб &mdash; всего два сменных комплекта белья с футболками, мягкие ребристые бортовые тапочки да пару бумажных блокнотов, старую привычку, от которой он не отказывался даже в космосе. Второй, тяжёлый баул был целиком набит калибровочными датчиками для солнечных жалюзи, запасными трансиверными платами и инструментом; всё это хозяйство нужно было сразу отнести в приборный шкаф на посту управления.</p>
+
+      <p>Но сперва следовало стянуть пропахший разгонным буксиром перелётный комбинезон.</p>
+
+      <p>Лев прикрыл створку капсулы не до конца, расстегнул молнию, стащил рукава и брючины &mdash; и в ту самую секунду, когда стоял посреди тесного отсека в чём мать родила, нащупывая рукой чистую футболку на полке, затылком и лопатками вдруг поймал чужой, тяжёлый, немигающий взгляд.</p>
+
+      <p>Он резко обернулся к приоткрытой щели люка.</p>
+
+      <p>В полумраке технического коридора между серебристыми трубами регенерации и вентиляционным коробом было пусто. Ни шагов, ни шороха, только ровный, убаюкивающий шелест вентиляции. Лев нахмурился, постоял секунду в растерянности &mdash; привиделось, что ли, после перегрузок на боте? &mdash; поскорее натянул футболку, штаны и мягкие ребристые тапочки, подхватил технический баул и пошёл обратно в кают-компанию &mdash; оттуда коридоры расходились по всему вахтенному блоку, в том числе и к посту управления.</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="1scene-1.html">&larr; Сцена I. Пересадка на ходу</a>
+      <a href="1scene-3.html">Сцена III. Приёмка поста &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
+

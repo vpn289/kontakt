@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Циклер Земля — Венера — Сцена IV</title>
+  <style>
+    :root {
+      --bg-color: #12100f;
+      --surface-color: #1b1816;
+      --text-main: #ebe4dc;
+      --text-muted: #9e9389;
+      --accent-amber: #e09f5a;
+      --accent-coffee: #b87b4b;
+      --border-color: #2e2925;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-coffee), var(--accent-amber));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f7f2ec;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    article p {
+      margin-bottom: 1.25rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    .nav-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-amber);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Паром «Геспер-4» &middot; Сцена IV</span>
+      <h1>Вечерний паёк</h1>
+      <div class="meta-bar">
+        <span>Дистанция от Земли: 1,33 млн км</span>
+        <span>Задержка сигнала: 8.9 сек</span>
+      </div>
+    </header>
+
+    <article>
+      <p>Лев поймал себя на том, что уже в третий раз перечитывает один и тот же абзац в журнале регламентов, но слова рассыпаются на отдельные буквы и никак не складываются в смысл, а карандаш в руке вместо расчётной цифры вывел на полях блокнота бессмысленную завитушку. Он моргнул, потёр переносицу и только тогда бросил взгляд на бортовые часы в углу терминала.</p>
+
+      <p>&mdash; Так. Стоп. Голова уже не варит, надо сделать перерыв, &mdash; пробормотал он вслух и тут же присвистнул, разглядев цифры. &mdash; Ого! Да тут не перерыв, тут давно пора на боковую.</p>
+
+      <p>Спина затекла даже в лёгкой, пружинистой трети <em>g</em>, в висках глухо позванивала привычная для первого дня перегрузки усталость. Лев погасил измерительные контуры, прихватил свою синюю термокружку и побрёл с поста управления через кают-компанию к жилому коридору.</p>
+
+      <p>И уже на выходе из общего отсека вдруг остановился, принюхавшись.</p>
+
+      <p>В воздухе висел тонкий, дразнящий запах чего-то тёплого, пряного и съестного &mdash; не то водорослевого бульона, не то печёных овощей. Желудок тут же отозвался коротким, требовательным урчанием, напомнив, что со времени утреннего стыковочного кофе во рту у него не было ни крошки.</p>
+
+      <p>Лев свернул обратно в кают-компанию, подошёл к санитарной нише у переборки и сунул ладони под инфракрасный глаз дозатора. Щёлкнул клапан &mdash; на кожу упала порция тёплой, пахнущей эвкалиптом увлажняющей дезинфицирующей пенки. Никаких тебе рукомойников и гор мусорных салфеток: растёр в ладонях, через десять секунд всё впиталось без следа, и ни капли лишней мыльной воды не ушло в и без того перегруженные фильтры регенерации.</p>
+
+      <p>Вытерев руки, Лев подошёл к пищевому раздатчику &mdash; широкой серой панели с сенсорным экраном и тремя лотками выдачи &mdash; и прищурился на вечерний рацион.</p>
+
+      <p>&mdash; М-да... Меню &mdash; не разжиреешь на таком, &mdash; тихо хмыкнул он, листая позиции. &mdash; Пресс-салат. Рыбные палочки из сублимата, овощные галеты... Суп-мисо с креветкой. А где же кофе, позвольте спросить? Тут на ночь только травяной чай, шиповник и вода.</p>
+
+      <p>Лев выбрал суп-мисо с креветкой и пару овощных галет, набрал в свою синюю термокружку горячего травяного чая с мятой и чабрецом и присел к столу, напротив которого во всю ширину переборки мягко светился обзорно-информационный монитор со стабилизированной картинкой с внешних камер фермы: тонкий, ослепительно-голубой серп уходящей Земли и россыпь неподвижных, немигающих звёзд.</p>
+
+      <p>Лев доел, протёр термокружку влажной салфеткой, убрал в личный пенал и побрёл к себе в капсулу.</p>
+
+      <p>В жилом коридоре стояла ровная корабельная тишина. Лев забрался к себе, оставил створку чуть приоткрытой, снял тапочки и вытянулся на узкой койке. Снизу сквозь жёлтый силиконовый коврик пробивалось мягкое, медово-янтарное свечение гидропоники. Лев просунул ноги под страховочные ремни и почти сразу провалился в тяжёлый, вязкий сон без сновидений &mdash; снова как в первые дни курсантства.</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="1scene-3.html">&larr; Сцена III. Приёмка поста</a>
+      <a href="1scene-5.html">Сцена V. «Шшурх» и кольца Сатурна &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
+

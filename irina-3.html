@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Циклер Земля — Венера — Ветка Ирины · Сцена III</title>
+  <style>
+    :root {
+      --bg-color: #12100f;
+      --surface-color: #1b1816;
+      --text-main: #ebe4dc;
+      --text-muted: #9e9389;
+      --accent-amber: #e09f5a;
+      --accent-coffee: #b87b4b;
+      --border-color: #2e2925;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-coffee), var(--accent-amber));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f7f2ec;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    article p {
+      margin-bottom: 1.25rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    article p.dialogue {
+      padding-left: 1rem;
+      border-left: 2px solid var(--accent-coffee);
+      color: #f7f2ec;
+    }
+
+    article p.song {
+      padding-left: 1rem;
+      border-left: 2px dashed var(--accent-amber);
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .nav-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-amber);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Паром «Геспер-4» &middot; Ветка Ирины &middot; Сцена III</span>
+      <h1>«Командировки» на другой конец фермы</h1>
+      <div class="meta-bar">
+        <span>Дистанция от Земли: 0,55 млн км</span>
+        <span>Задержка сигнала: 3,7 сек</span>
+      </div>
+    </header>
+
+    <article>
+      <p>На третьей неделе перегона паром превратился в коммунальную квартиру, где соседи встречаются только у общего холодильника.</p>
+
+      <p>Каждое утро после своего гранулированного чая Лев забирал поясную сумку с тестером, поднимался на лифте в невесомый осевой узел и уходил по двухсотметровой спице на противоположный конец станции &mdash; расконсервировать транзитный пассажирский модуль перед сближением с Землей. И пропадал там до самого ужина.</p>
+
+      <p>Ирина оставалась в вахтенной линзе одна &mdash; если не считать Шнапса, который после обеда забирался греться на тёплый кожух регенератора и смотрел на неё с таким ленивым осуждением, словно это она лично выгнала второго человека на другую сторону фермы.</p>
+
+      <p class="song">&laquo;...на Венере дождь из серых облаков, а у нас в отсеке &mdash; ноль-три от оков...&raquo;</p>
+
+      <p>Тихо тянула под нос Ирина, перебирая картриджи поглотителя в санитарном шлюзе. Песенка из старого земного плейлиста прицепилась с утра и никак не отпускала, хотя настроение было вовсе не лирическим.</p>
+
+      <p>Больше всего её бесило то, что она прекрасно знала, чем именно он там занимается.</p>
+
+      <p>На прошлой неделе Ирина сама заходила в пассажирскую линзу &mdash; прогнала продувку атмосферы, вытерла пыль с поручней, проверила клапаны в санитарных кабинках, навела в пустом отсеке стерильную, почти больничную чистоту. А потом туда повадился ходить Лев. И каждый раз, когда она поднималась следом проверить датчики влажности, её начинало мелко трясти: сервисные лючки вскрыты, на пластике настила &mdash; тёмные разводы от подошв, в углу у распределительного щита забыт пустой фантик от протеинового батончика, а воздух пахнет горелой канифолью и озоном после прогона силовых шин.</p>
+
+      <p class="dialogue">&mdash; Ну чисто ребёнок, &mdash; фыркала Ирина в пустой пассажирский зал, собирая ветошью невидимую пыль с приборной панели. &mdash; Придёт, разворошит всё, намусорит, тумблерами пощёлкает &mdash; и обратно к себе, в блокнотике галочки ставить. А кому потом перед приёмом пассажиров всё это снова отмывать до блеска? Правильно, Ирине. Ей же делать больше нечего.</p>
+
+      <p>В вахтенной линзе они теперь почти не разговаривали. Вечером Лев возвращался с того конца фермы уставший, с красными от мониторов глазами, молча ел свой суп-мисо, вежливо кивал и уходил в свою капсулу &mdash; даже жёлтый коврик над оранжереей, судя по всему, давно перестал его волновать, превратившись для него в такой же привычный фон, как гул вентиляции.</p>
+
+      <p>Ирина ловила себя на том, что всё чаще замирает посреди коридора с тряпкой или ключом в руке, глядя в глухую переборку его ниши, и чувствует, как внутри туго, виток за витком, скручивается тяжёлая пружина. Ни скандала, ни повода, ни одного грубого слова &mdash; просто глухое, липкое одиночество вдвоём, когда до Земли остаётся меньше двух недель, солнечный свет в обзорнике становится мягче и привычнее, а человек за тонкой стенкой живёт в каком-то своём, непробиваемом аквариуме.</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="irina-2.html">&larr; Ветка Ирины &middot; Сцена II</a>
+      <a href="act-3-1.html">Акт III &middot; Срыв Киприды &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
+

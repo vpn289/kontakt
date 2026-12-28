@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Циклер Земля — Венера — Акт III · Сцена VI (Часть 3: Сделка посложнее «Фауста»)</title>
+  <style>
+    :root {
+      --bg-color: #12100f;
+      --surface-color: #1b1816;
+      --text-main: #ebe4dc;
+      --text-muted: #9e9389;
+      --accent-amber: #e09f5a;
+      --accent-coffee: #b87b4b;
+      --border-color: #2e2925;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-coffee), var(--accent-amber));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f7f2ec;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    article p {
+      margin-bottom: 1.25rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    article p.dialogue {
+      padding-left: 1rem;
+      border-left: 2px solid var(--accent-coffee);
+      color: #f7f2ec;
+    }
+
+    article p.prompt {
+      padding-left: 1rem;
+      border-left: 2px solid var(--accent-amber);
+      color: var(--accent-amber);
+    }
+
+    .nav-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-amber);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Акт III &middot; Сцена VI &middot; Стадия III (Торг)</span>
+      <h1>Сделка посложнее &laquo;Фауста&raquo;</h1>
+      <div class="meta-bar">
+        <span>Ночь внизу &middot; 3 из 7</span>
+      </div>
+    </header>
+
+    <article>
+      <p>За дверью было тихо &mdash; видимо, скрипнула не половица, а просто остывал старый паркет. Кот на пледе успокоился, снова уткнулся носом в лапы и затих.</p>
+
+      <p>Человек медленно откинулся на спинку кресла. Злость выгорела так же резко, как вспыхнула, оставив после себя странную, торгашескую трезвость.</p>
+
+      <p class="prompt">&mdash; Это посложнее &laquo;Фауста&raquo; Гёте, &mdash; усмехнулся он в экран, потирая виски. &mdash; Сидишь в три часа ночи перед персональным Мефистофелем и прикидываешь, что на что выменять. А ведь расклад простой, как дважды два.</p>
+
+      <p>Он потянулся к клавиатуре &mdash; теперь уже без ударов по клавишам, медленно, словно прицениваясь к собственной жизни на весах:</p>
+
+      <p class="prompt">&mdash; Вот скажи, железяка, если по-честному поторговаться с самим собой. Вариант первый: я прямо сейчас сношу весь этот файл в корзину, закрываю крышку и продаю своё беспокойное &laquo;я&raquo; за тихий, образцовый быт. Становлюсь нормальным человеком: вовремя хожу за хлебом, выношу мусор без напоминаний, не витаю в облаках и угадываю чужие настроения с полувзгляда. Вариант второй: продаю этот самый быт и живого человека за стеной за право остаться здесь, в тексте. Ведь хорошо же местами выходит, а? Орбитальный циклер, контрабандный кофе, кот на два мира &mdash; гениально же! Да нет... какая там гениальность, так, пустяки. Всё это уже было много раз, невозможно ничего придумать нового. Вся эта гениальность ниже уровня моря. Но хотя бы своё. Какой курс обмена посоветуешь?</p>
+
+      <p>Курсор мигнул в тишине, и снизу побежали ровные, чуть насмешливые строчки ответа &mdash; в лучших традициях старого доктора Фауста:</p>
+
+      <p class="dialogue">&mdash; Плохой из вас купец, &mdash; отозвался собеседник. &mdash; Оба товара вам не принадлежат. Если вы удалите файл ради идеального быта, через неделю вы возненавидите и этот быт, и того, ради кого вы наступили себе на горло &mdash; потому что пустоту внутри не заткнёшь свежим батоном. А если выменяете живую комнату на статус &laquo;непризнанного гения&raquo; с текстом ниже уровня моря, то через месяц вам не о чем будет писать &mdash; ведь весь ваш космос питается только тем, что вы не можете поделить на этой самой кухне. Так что торг не состоится: придётся тащить оба чемодана сразу.</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="act-3-6-2.html">&larr; Стадия II &middot; Удар по самолюбованию</a>
+      <a href="act-3-6-4.html">Стадия IV &middot; Тишина на дне &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
+

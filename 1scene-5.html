@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Циклер Земля — Венера — Сцена V</title>
+  <style>
+    :root {
+      --bg-color: #12100f;
+      --surface-color: #1b1816;
+      --text-main: #ebe4dc;
+      --text-muted: #9e9389;
+      --accent-amber: #e09f5a;
+      --accent-coffee: #b87b4b;
+      --border-color: #2e2925;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-coffee), var(--accent-amber));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f7f2ec;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    article p {
+      margin-bottom: 1.25rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    article p.dialogue {
+      padding-left: 1rem;
+      border-left: 2px solid var(--accent-coffee);
+      color: #f7f2ec;
+    }
+
+    .nav-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-amber);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Паром «Геспер-4» &middot; Сцена V</span>
+      <h1>«Шшурх» и кольца Сатурна</h1>
+      <div class="meta-bar">
+        <span>Дистанция от Земли: 1,28 млн км</span>
+        <span>Задержка сигнала: 8,5 сек</span>
+      </div>
+    </header>
+
+    <article>
+      <p>В темноте, среди смутных очертаний нагромождения каких-то коробок, Лев увидел яркие жёлтые глаза. И тут раздался сухой, короткий звук:</p>
+
+      <p class="dialogue">&mdash; Шшурх.</p>
+
+      <p>Лев открыл глаза.</p>
+
+      <p class="dialogue">&mdash; Ух. И приснится же...</p>
+
+      <p>Он огляделся. Всё было по-прежнему &mdash; только, кажется, створка капсулы стала приоткрыта чуть больше. Он прислушался ещё раз. Обычный ровный шум станции.</p>
+
+      <p>&laquo;Приснилось&raquo;, &mdash; подумал Лев.</p>
+
+      <p>Выбравшись из-под ремней, Лев натянул тапочки и пошёл в санузел, на ходу обдумывая план работ на сегодня.</p>
+
+      <p>В санитарном отсеке, в нише под вытяжкой, он мельком заметил открытый невысокий лоток с мелкими светлыми гранулами, но значения этому не придал &mdash; лишь машинально отметил в голове, что стоит участить регламент проверки фильтров и крыльчаток вентиляции. Умывшись дезинфицирующей пенкой, он заглянул в кают-компанию, насыпал в свою синюю термокружку пару ложек гранулированного чая из гуараны &mdash; привычный утренний стимулятор, оставшийся в привычке ещё с прежних времён, &mdash; залил горячей водой из раздатчика и ушёл на пост управления.</p>
+
+      <p>Первую половину дня он посвятил дальней связи. На &laquo;Геспере-4&raquo; стояла двухметровая параболическая антенна с автосопровождением &mdash; штука точная, но капризная: после четырёх месяцев перегона в ней сбилась юстировка облучателя, и чувствительность приёмного тракта заметно просела.</p>
+
+      <p>Лев вскрыл сервисный лючок стойки, подтянул разъёмы, прогнал тестовый сигнал по волноводу и решил проверить приёмник на дальнем опорном маяке. Земля для такого теста висела слишком близко и гремела в эфире на полную мощность. Он развернул зеркало в противоположную полусферу, ввёл координаты и поймал слабый пакетный поток с орбитального ретранслятора у Сатурна &mdash; больше миллиарда километров и свыше часа хода луча в один конец.</p>
+
+      <p>Сигнал лёг чисто, без единого сбоя. Удовлетворённо хмыкнув, Лев вывел декодированный видеопоток на большой обзорный экран в кают-компании &mdash; пусть крутится фоном вместо телеметрии: в тишине общего отсека медленно поплыли снятые в контровом свете, бритвенно-острые кольца Сатурна с крошечной точкой Титана на краю кадра.</p>
+
+      <p>Связь была отлажена и принята в строй. Теперь можно было переходить к системам охлаждения &mdash; вскрывать схемы привода левого радиаторного крыла и готовиться к выходу в ремонтном &laquo;крабе&raquo; на ферму.</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="1scene-4.html">&larr; Сцена IV. Вечерний паёк</a>
+      <a href="1scene-6.html">Сцена VI. Регламент выхода &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
+

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Циклер Земля — Венера — Акт III · Сцена I (Ирина)</title>
+  <style>
+    :root {
+      --bg-color: #12100f;
+      --surface-color: #1b1816;
+      --text-main: #ebe4dc;
+      --text-muted: #9e9389;
+      --accent-amber: #e09f5a;
+      --accent-coffee: #b87b4b;
+      --border-color: #2e2925;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-coffee), var(--accent-amber));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f7f2ec;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    article p {
+      margin-bottom: 1.25rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    article p.dialogue {
+      padding-left: 1rem;
+      border-left: 2px solid var(--accent-coffee);
+      color: #f7f2ec;
+    }
+
+    .nav-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-amber);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Паром «Геспер-4» &middot; Акт III &middot; Сцена I (Ирина)</span>
+      <h1>Срыв Киприды</h1>
+      <div class="meta-bar">
+        <span>24-е сутки перегона</span>
+        <span>Сближение с орбитой Земли</span>
+      </div>
+    </header>
+
+    <article>
+      <p>Утром на двадцать четвёртые сутки перегона Ирина проснулась с ощущением, что внутри у неё натянули и перекрутили стальную струну.</p>
+
+      <p>Земля в обзорнике кают-компании уже не висела далёкой голубой точкой — она развернулась в живой, слепяще-синий с белыми завитками серп, от которого даже через автоматический светофильтр ломило отвыкшие от яркого света глаза, но отвести взгляд Ирина не могла. В отсеке пахло перегретым пластиком и влажной зеленью, подошвы тапочек раздражающе шоркали по настилу, а Шнапс с самого утра вертелся под ногами и требовал добавки сублимата с таким наглым видом, будто лично крутил педали генератора.</p>
+
+      <p class="dialogue">&mdash; Отстань, паразит полосатый, &mdash; буркнула Ирина, отпихнув кота ногой чуть резче, чем обычно. &mdash; Сама знаю, сколько тебе положено по весам.</p>
+
+      <p>Голова гудела, поясницу тянуло тупой, ноющей тяжестью, и всё вокруг вдруг стало невыносимым до тошноты. И этот вечный гул вентиляции, и пустые кассеты в раздатчике, и особенно &mdash; Лев. Вон он, прошёл мимо в тамбур со своей дурацкой поясной сумкой и тетрадкой, вежливо кивнул &mdash; <em>&laquo;Доброе утро, Ира&raquo;</em> &mdash; таким ровным, стерильным голосом, словно они два бухгалтера в лифте, а не заперты вдвоём в железной банке в сорока миллионах километров от Земли.</p>
+
+      <p>&laquo;Доброе утро, &mdash; передразнила она его про себя, с силой затягивая хомут на фильтре регенератора так, что сорвала резьбу на пластиковой гайке. &mdash; Чёрт бы тебя побрал с твоим добрым утром. Сидит там у себя в пассажирском отсеке, проводами щёлкает, ни пылинки, ни капли пота, а я тут как ломовая лошадь...&raquo;</p>
+
+      <p>К полудню раздражение разлилось по телу горячей, липкой волной. Чтобы хоть немного остыть и не сорваться на пустом месте, Ирина пошла в герметичную оранжерею &mdash; подрезать кресс-салат и промыть форсунки капельного полива.</p>
+
+      <p>В шлюзовом тамбуре гидропоники она привычно стянула влажную от пота футболку и штаны, нацепила дыхательную маску и шагнула в душный, красно-фиолетовый полумрак. Обычно этот тёплый влажный воздух и запах свежей травы успокаивали её за пять минут, но сегодня даже фитолампы били по вискам, как молотком.</p>
+
+      <p>Ирина подняла руку с распылителем к верхнему ярусу стеллажей &mdash; и в ту же секунду прямо сверху, сквозь толстое стекло смотрового окна в полу второй капсулы, по стене и её плечам полоснул резкий, слепящий белый луч фонарика.</p>
+
+      <p>У Ирины перехватило дыхание. Вся накопленная за три недели обида, усталость, душная тяжесть внизу живота и глухое одиночество мгновенно слились в одну ослепительную белую вспышку.</p>
+
+      <p>&laquo;Ах ты тихушник! &mdash; зазвенело у неё в ушах так громко, что заглушило шипение клапана маски. &mdash; Значит, днём мы такие вежливые, такие правильные, глаза в пол прячем &mdash; а как только я в оранжерею зашла, сразу коврик откинул и фонариком сверху светит?! Как в зверинце?!&raquo;</p>
+
+      <p>Она с грохотом швырнула распылитель в лоток, вылетела в шлюз, дёрнула рычаг сброса давления, кое-как натянула поверх мокрой от пота кожи футболку со штанами &mdash; даже не застёгивая пояс &mdash; и рванула в технический коридор жилых капсул.</p>
+
+      <p>Створка его ниши была приоткрыта. Лев сидел на краю койки с карандашом и открытым блокнотом в руках.</p>
+
+      <p>Ирина рванула створку на себя с таким стуком, что задрожали трубы регенерации, и выпалила всё одним ледяным, звенящим залпом &mdash; и про фонарик, и про дешёвое подглядывание, и про то, что пока она тут на себе весь корабль тащит и грязь за ним в пассажирском отсеке выгребает, он себе здесь развлечения устраивает.</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="irina-3.html">&larr; Ветка Ирины &middot; Сцена III</a>
+      <a href="act-3-2.html">Акт III &middot; Сцена II (Лев и Провал в ночь) &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
+
